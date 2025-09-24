@@ -53,7 +53,7 @@ class Intersection_plane(Opt_Element):
     # return model_intersection_plane(**self.draw_dict)
   
   
-  def spot_diagram(self, beam, aberration_analysis=False,default_diagram_size=0):
+  def spot_diagram(self, beam, aberration_analysis=False,default_diagram_size=0, title=''):
     """
       Draw the Spot diagram at the intersection plane
 
@@ -220,6 +220,7 @@ class Intersection_plane(Opt_Element):
     # plt.axhline(0, color = 'black', linewidth = 1,linestyle = '--')
     # plt.axvline(0, color = 'black', linewidth = 1,linestyle = '--')
     # plt.axis('equal')
+    plt.title(title)
     plt.show()
     return point_x,point_y
   
